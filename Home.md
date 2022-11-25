@@ -1,1 +1,2 @@
-Welcome to the commento-re wiki!
+- [Environment Variables added in Revised Edition](https://github.com/mzch/commento-re/wiki/Environment-Variables-added-in-Revised-Edition)
+- [List of Environment Variables]()
