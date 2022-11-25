@@ -1,2 +1,2 @@
 - [Environment Variables added in Revised Edition](https://github.com/mzch/commento-re/wiki/Environment-Variables-added-in-Revised-Edition)
-- [List of Environment Variables]()
+- [List of Environment Variables](https://github.com/mzch/commento-re/wiki/List-of-Environment-Variables)
