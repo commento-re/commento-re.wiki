@@ -32,7 +32,7 @@ Example: `COMMENTO_BIND_ADDRESS=172.0.0.17`
 ***
 #### `COMMENTO_PORT`
 
-The port to bind the Commento server to. Defaults to 8080.
+The port to bind the Commento server to. Defaults to `8080`.
 
 Allowed: 0 - 65535
 
